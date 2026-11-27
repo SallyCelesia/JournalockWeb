@@ -33,10 +33,11 @@ const Home = () => {
       <Header/>
       <div className='homeContents'>
         <main className='introduction'>
-          <h1>Built for reflection. Designed for privacy</h1>
+          <span className="heroEyebrow">A little space for yourself</span>
+          <h1>Built for reflection.<br />Designed for privacy.</h1>
           <p>
-            Store your all journal entries safely<br/>
-            by encrypting in this simple and secured journaling space
+            A quieter place to keep your thoughts, revisit your days, and reflect.
+            <br />Your journal stays yours.
           </p>
         </main>
         <Button text={'Get Started'} onClick={handleGetStartedBtn}/>
@@ -54,7 +55,6 @@ const Home = () => {
                   cardText={journal.year} 
                   width={"100px"} 
                   height={"100px"} 
-                  bgColor={"pink"}
                   onClick={() => handleSelectJournal(journal.year)}
                 />
               ))}
@@ -62,7 +62,6 @@ const Home = () => {
                 cardText={<FaPlus />} 
                 width={"100px"} 
                 height={"100px"} 
-                bgColor={"lightblue"}
                 onClick={handleAddNewYear}
               />
             </div>

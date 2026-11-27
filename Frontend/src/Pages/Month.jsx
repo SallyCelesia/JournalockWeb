@@ -19,7 +19,6 @@ const Month = () => {
               cardText={month} 
               width={"180px"} 
               height={"180px"} 
-              bgColor={"#7e61a3"} 
               onClick={()=>navigate(`/${year}/${month}/daylist`)}
           />
         ))}

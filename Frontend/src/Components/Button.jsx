@@ -1,7 +1,7 @@
 
-const Button = ({text, onClick}) => {
+const Button = ({ text, onClick, type = 'button', className = '', ...props }) => {
   return (
-    <button onClick={onClick}>
+    <button type={type} className={className} onClick={onClick} {...props}>
       {text}
     </button>
   )

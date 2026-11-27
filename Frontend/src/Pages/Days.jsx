@@ -26,7 +26,6 @@ const Days = () => {
             cardText={day} 
             width={"90px"} 
             height={"90px"} 
-            bgColor={"#7e61a3"} 
             onClick={() => navigate(`/journalentry/${year}/${month}/${day}`)}
           />
         ))}

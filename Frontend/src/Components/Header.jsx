@@ -12,7 +12,7 @@ const Header = () => {
   return (
     <header>
       <NavLink className="brand" to="/" aria-label="JournalSpace home">
-        <h1>JournalSpace <i><IoDocumentLockOutline /></i></h1>
+        <h1>Journalock <i><IoDocumentLockOutline /></i></h1>
       </NavLink>
 
       <nav>
